@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     background-color: #f7abd2;
+}
+ 
+.primeironome{
+    color: #620796;
+    background-color: #bbe2f6;
+    padding: 10px;
+    font-size: 45px;
+}
+.sobrenome{
+    color: #f991a5;
+    background-color: #600909;
+    padding: 10px;
+    margin: 20px;
+}
+.nomecompleto{
+    color: #dcc55f;
+    background-color: #094730;
+    padding: 10px;
+    text-align: center;
+}
+.apelido{
+    color: #ef8a4b;
+    background-color: #9ae3b3;
+    padding: 10px;
+    margin-block: 15px;
+}
+
+
+
